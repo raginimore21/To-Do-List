@@ -1,0 +1,47 @@
+To-Do List Pro
+Project Overview
+
+To-Do List Pro is a feature-rich front-end web application designed to help users manage their daily tasks efficiently. It includes task management, priority levels, due dates, filters, dark mode, and a progress tracker. The project is built using HTML, CSS, and JavaScript, making it lightweight, responsive, and easy to use.
+
+Features
+Task Management
+
+Add new tasks with priority and due date
+
+Edit existing tasks
+
+Delete tasks with confirmation
+
+Mark tasks as Completed / Pending
+
+Filtering & Sorting
+
+Filter tasks by All / Completed / Pending
+
+Visual distinction for task priority (High / Medium / Low)
+
+User Interface
+
+Responsive and modern design using CSS Flexbox/Grid
+
+Progress bar showing percentage of completed tasks
+
+Dark Mode toggle for comfortable viewing
+
+Strikethrough style for completed tasks
+
+Data Persistence
+
+Uses localStorage to save tasks
+
+Tasks remain after page reload
+
+Technologies Used
+
+HTML5 – Structure of the app
+
+CSS3 – Styling and responsive design
+
+JavaScript (ES6) – App functionality and localStorage
+
+Optional: CSS Grid/Flexbox for layout and animations
